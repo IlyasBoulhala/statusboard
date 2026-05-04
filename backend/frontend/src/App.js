@@ -3,7 +3,7 @@ import { io } from "socket.io-client";
 import LoginForm from "./components/LoginForm";
 import StatusBoard from "./components/StatusBoard";
 
-const socket = io("http://localhost:3001");
+const socket = io("https://statusboard-pbu0.onrender.com");
 
 function App() {
   const [name, setName] = useState("");
